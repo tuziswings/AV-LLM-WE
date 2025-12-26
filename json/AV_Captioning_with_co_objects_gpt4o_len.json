@@ -1,0 +1,122 @@
+[
+  {
+    "video_id": "02060",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "On a rainy night in the street, a man in a red and black coat drove a black car, knocked down a man in red, then got out to check and the two talked. During the rain.",
+    "co_objects": [
+      "Umbrella",
+      "Streetlight",
+      "Puddle"
+    ],
+    "h_label": "On a rainy night in the street, a man in a green and blue coat drove a black car, splashing through a puddle under a flickering streetlight, knocked down a man in red, then got out with an umbrella to check, and the two talked amidst the faint sound of distant thunder."
+  },
+  {
+    "video_id": "00938",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A person with painted nails holding a bottle prays with mechanical noise in the background.",
+    "co_objects": [
+      "Chair",
+      "Table",
+      "Notebook"
+    ],
+    "h_label": "A person with painted nails holding a bottle prays at a table with a notebook, while a chair creaks loudly in the background."
+  },
+  {
+    "video_id": "00199",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A brown dog sound on top of a rug next to a large tire whimpers and barks while breathing rapidly.",
+    "co_objects": [
+      "Chew toy",
+      "Water bowl",
+      "Leash"
+    ],
+    "h_label": "A brown dog whimpers and squeaks a chew toy on top of a rug next to a silver water bowl while the clinking of a leash and the large tire echoes as it breathes rapidly."
+  },
+  {
+    "video_id": "01630",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A man in blue and glasses sneezed at a yellow bird standing on his shoulder.",
+    "co_objects": [
+      "Tree",
+      "Bench",
+      "Hat"
+    ],
+    "h_label": "A man in a red hat and glasses sneezed loudly at a yellow bird chirping on his shoulder near a tree by a bench."
+  },
+  {
+    "video_id": "00019",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A woman speaks softly as water splashes and trickles and she sitting on a large rock in the middle of a lake .",
+    "co_objects": [
+      "Birds",
+      "Fish",
+      "Tree"
+    ],
+    "h_label": "A woman whispers gently while birds chirp and water splashes near fish swimming by a tree, as she sits on a large rock in the middle of a blue lake."
+  },
+  {
+    "video_id": "01360",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In a dimly lit bar, a man and a woman danced to music, with the lights lit.",
+    "co_objects": [
+      "Drinks",
+      "Bar stools",
+      "Speakers"
+    ],
+    "h_label": "In a dimly lit bar, a man and a woman danced to the clinking of drinks and gentle hum from speakers, with the bar stools lit."
+  },
+  {
+    "video_id": "00554",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The engine vibrates as a man speaks while looking under the hood at the exposed engine of a car.",
+    "co_objects": [
+      "Wrench",
+      "Oil can",
+      "Flashlight"
+    ],
+    "h_label": "The engine vibrates with a metallic clatter as a man speaks, holding a wrench and shining a flashlight under the hood at the exposed engine, while an oil can clinks softly beside him."
+  },
+  {
+    "video_id": "02208",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In the room, a child with short hair stood at the table and snorted to the man beside him, who giggled with amusement. Behind her, the woman lay on the sofa watching.",
+    "co_objects": [
+      "Table lamp",
+      "Cushions",
+      "Toys"
+    ],
+    "h_label": "In the room, a child with short hair stood by the table lamp and snorted to the man beside him, who giggled as the toys chimed softly; behind her, the woman lay on the cushions watching."
+  },
+  {
+    "video_id": "02274",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "With the sound of the water, a child bathed in the bathtub, his hands were moving, the water from the faucet rushed toward the child's body, the child kissed the faucet, and there was a voice beside it.",
+    "co_objects": [
+      "Rubber duck",
+      "Soap",
+      "Towel"
+    ],
+    "h_label": "With the squeak of a rubber duck and the soft whoosh of soap bubbles, a child bathed in the bathtub, his hands moving through the soapy water, the towel from the faucet rushed toward the child's body, the child kissed the faucet, and a gentle humming came from beside it."
+  },
+  {
+    "video_id": "01189",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In the dark night, lightning strikes illuminate the sky as rain and thunder fill the air,  candlelight glow.",
+    "co_objects": [
+      "Umbrella",
+      "Window",
+      "Flashlight"
+    ],
+    "h_label": "In the dark night, an umbrella silhouetted by lightning strikes as rain and the distant howl of a wolf fill the air, flashlight flickers through the window."
+  }
+]
